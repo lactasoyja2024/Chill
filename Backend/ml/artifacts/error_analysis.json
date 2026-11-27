@@ -1,0 +1,266 @@
+{
+  "threshold": 0.5,
+  "test_reviews": 11299,
+  "confusion_matrix": {
+    "labels": [
+      "negative",
+      "positive"
+    ],
+    "matrix": [
+      [
+        501,
+        186
+      ],
+      [
+        274,
+        10338
+      ]
+    ]
+  },
+  "missed_negative_by_stars": {
+    "1": {
+      "reviews": 492,
+      "errors": 96,
+      "error_rate": 0.1951
+    },
+    "2": {
+      "reviews": 195,
+      "errors": 90,
+      "error_rate": 0.4615
+    }
+  },
+  "false_alarm_by_stars": {
+    "4": {
+      "reviews": 1970,
+      "errors": 101,
+      "error_rate": 0.0513
+    },
+    "5": {
+      "reviews": 8642,
+      "errors": 173,
+      "error_rate": 0.02
+    }
+  },
+  "by_length": {
+    "สั้น (≤5 คำ)": {
+      "negative_reviews_missed": {
+        "reviews": 87,
+        "errors": 42,
+        "error_rate": 0.4828
+      },
+      "positive_reviews_flagged": {
+        "reviews": 1490,
+        "errors": 64,
+        "error_rate": 0.043
+      }
+    },
+    "กลาง (6-20 คำ)": {
+      "negative_reviews_missed": {
+        "reviews": 238,
+        "errors": 70,
+        "error_rate": 0.2941
+      },
+      "positive_reviews_flagged": {
+        "reviews": 3953,
+        "errors": 104,
+        "error_rate": 0.0263
+      }
+    },
+    "ยาว (>20 คำ)": {
+      "negative_reviews_missed": {
+        "reviews": 362,
+        "errors": 74,
+        "error_rate": 0.2044
+      },
+      "positive_reviews_flagged": {
+        "reviews": 5169,
+        "errors": 106,
+        "error_rate": 0.0205
+      }
+    }
+  },
+  "with_contrast_word": {
+    "negative_reviews_missed": {
+      "reviews": 285,
+      "errors": 65,
+      "error_rate": 0.2281
+    },
+    "positive_reviews_flagged": {
+      "reviews": 2613,
+      "errors": 90,
+      "error_rate": 0.0344
+    }
+  },
+  "without_contrast_word": {
+    "negative_reviews_missed": {
+      "reviews": 402,
+      "errors": 121,
+      "error_rate": 0.301
+    },
+    "positive_reviews_flagged": {
+      "reviews": 7999,
+      "errors": 184,
+      "error_rate": 0.023
+    }
+  },
+  "with_negation": {
+    "negative_reviews_missed": {
+      "reviews": 500,
+      "errors": 77,
+      "error_rate": 0.154
+    },
+    "positive_reviews_flagged": {
+      "reviews": 3652,
+      "errors": 183,
+      "error_rate": 0.0501
+    }
+  },
+  "mostly_thai": {
+    "negative_reviews_missed": {
+      "reviews": 677,
+      "errors": 182,
+      "error_rate": 0.2688
+    },
+    "positive_reviews_flagged": {
+      "reviews": 10457,
+      "errors": 271,
+      "error_rate": 0.0259
+    }
+  },
+  "mostly_english": {
+    "negative_reviews_missed": {
+      "reviews": 10,
+      "errors": 4,
+      "error_rate": 0.4
+    },
+    "positive_reviews_flagged": {
+      "reviews": 155,
+      "errors": 3,
+      "error_rate": 0.0194
+    }
+  },
+  "examples_missed_negative": [
+    {
+      "stars": 1,
+      "p_positive": 0.999,
+      "text": "ดอกไม้สวยบรรยากาศดีอากาศสดชื่นเหมาะสำหรับครอบครัวค่ะ"
+    },
+    {
+      "stars": 2,
+      "p_positive": 0.999,
+      "text": "จุดชมวิวที่อยู่อยู่บนยอดเขา เป็นส่วนหนึ่งของคาเฟ่ ซึ่งหันหน้าไปทางทิศตะวันออก ซึ่งชายหาดที่อยู่ด้านล่างจะเป็นหาดโตนด ทางคาเฟ่จากลานจอดรถมอเตอร์ไซค์อยู่ด้านหน้าก"
+    },
+    {
+      "stars": 1,
+      "p_positive": 0.999,
+      "text": "บรรยากาศดี"
+    },
+    {
+      "stars": 1,
+      "p_positive": 0.999,
+      "text": "ห้องพักสะอาด เข้าไปในห้องหอม สดชื่นมากๆ บรรยากาศรอบๆสดชื่น ต้นไม้ใหญ่ๆ เจ้าของรีสอร์ทดูแลดี พูดเพราะ ยิ้มแย้มแจ่มใส เป็นกัน ทีโอกาสไปเชียงใหม่จะแวะไปอีกคะ"
+    },
+    {
+      "stars": 1,
+      "p_positive": 0.998,
+      "text": "บรรยากาศดีเจ้าของรีสอร์ทก็เป็นกันเองพักผ่อนได้เต็มที่หลับสบาย"
+    },
+    {
+      "stars": 1,
+      "p_positive": 0.998,
+      "text": "บรรยากาศดีค่ะ เจ้าของอัธยาศัยดี เป็นกัน ราคาไม่แพง เงียบสงบ เพราะสำหรับคนที่ไม่ชอบความวุ่นวาย แนะนำที่นี่เลยค่ะ"
+    },
+    {
+      "stars": 2,
+      "p_positive": 0.997,
+      "text": "พาทีมงานเดินสำรวจเมื่อวันที่  11 ก.ค.63  ระยะทางประมาณ 1 กม.จากถนน  ก็ยังคงสภาพธรรมชาติ แม้น้ำจะน้อยแต่ก็มีไหลตลอด ซึ่งทีมเราเดินถึงแค้ชั้นที่1 เหมาะสำรับคนชอบเ"
+    },
+    {
+      "stars": 2,
+      "p_positive": 0.997,
+      "text": "น้ำตก เบบี๋ พาเด็กๆ มาเล่นน้ำ ผู้ใหญ่นั่งดู"
+    },
+    {
+      "stars": 2,
+      "p_positive": 0.996,
+      "text": "ใครว่าไม่ชอบ ผมกับลูกครับวิ่งออกำลังเกือบทุกเช้า มาครับออกกำลังเพื่อสุขภาพ มาดูวิถีแบบบ้านครับธรรมชาติสุดๆ"
+    },
+    {
+      "stars": 1,
+      "p_positive": 0.996,
+      "text": "สะพานสวยมาก ผู้คนอัธยาศัยดี แต่ห้องน้ำที่ศูนย์ OTOP ไม่เคยเปิดเลยครับ ผ่านกี่รอบก็ล๊อคตลอด"
+    },
+    {
+      "stars": 2,
+      "p_positive": 0.995,
+      "text": "ชมวิวแม่น้ำโขง โขงเจียม ท่าเรือบ้านด่าน"
+    },
+    {
+      "stars": 1,
+      "p_positive": 0.995,
+      "text": "ท่องเที่ยวธรรมชาติ กับบรรยากาศอันแสนอบอุ่นของเจ้าของบ้าน จุดชมวิวหลังหอดูดาว"
+    }
+  ],
+  "examples_false_alarm": [
+    {
+      "stars": 5,
+      "p_positive": 0.008,
+      "text": "เคยไปเมื่อ 30ปีก่อน คิดว่า ไม่มีแล้ว"
+    },
+    {
+      "stars": 5,
+      "p_positive": 0.012,
+      "text": "ไม่ได้นอน555+"
+    },
+    {
+      "stars": 4,
+      "p_positive": 0.014,
+      "text": "ไป่ไม่กลับ หลับไม่ตื่น ฟื้นไม่มี หนีไม่พ้น"
+    },
+    {
+      "stars": 5,
+      "p_positive": 0.015,
+      "text": "สนุกมากๆคะ"
+    },
+    {
+      "stars": 4,
+      "p_positive": 0.017,
+      "text": "พนักงานบริการดี อาหารอร่อย ห้องอัพเกรดให้เพราะห้องที่จองปิดปรับปรุง ไดร์เป่าผมไม่แรงเลยกว่าจะเป่าผมเสร็จ ที่นอนยุบไม่ค่อยดี นอนปวดหลัง ไฟตก ไม่สมราคา เน็ตไม่ดี"
+    },
+    {
+      "stars": 5,
+      "p_positive": 0.018,
+      "text": "ยังไม่ได้ไป ครับ"
+    },
+    {
+      "stars": 5,
+      "p_positive": 0.018,
+      "text": "ไม่มีลิง"
+    },
+    {
+      "stars": 5,
+      "p_positive": 0.025,
+      "text": "ดีครับเคยปิดร้างไปตอนนั้น ร้าง ขยะเยอะ น้ำแห้งสกปรก ตอนนี้กลับมาเปิดใหม่ น้ำเยอะ สวยงาม ลองดูรูปและคลิปได้ครับ"
+    },
+    {
+      "stars": 5,
+      "p_positive": 0.025,
+      "text": "แจ้งเครื่อข่ายสัญญา AIS ไป ไม่ได้เลย"
+    },
+    {
+      "stars": 4,
+      "p_positive": 0.026,
+      "text": "เจ้าของบริการดีมาก ห้องราคา500 เตียงไม่แข็ง แต่ผ้าเช็ดตัวเก่า ห้องแอร์ แต่ปรับไม่ได้ เลยได้ฟิวห้องพัดลมในราคาห้องแอร์"
+    },
+    {
+      "stars": 4,
+      "p_positive": 0.032,
+      "text": "อุโมงค์นี้ไม่เลวเลยนะ แต่เสียดายที่ตอนนี้ไม่มีการแสดงหรือการตกแต่งอะไรเลย! มันสะอาดและเย็นสบายมากเลย"
+    },
+    {
+      "stars": 5,
+      "p_positive": 0.039,
+      "text": "ตอนนี้ยังไม่ค่อยมีน้ำ"
+    }
+  ]
+}

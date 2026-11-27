@@ -1,0 +1,14 @@
+.env
+data/*.csv
+data/*.zip
+data/*.log
+Backend/ml/artifacts/*.joblib
+Backend/ml/artifacts/wangchanberta_sentiment/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+Backend/uploads/
+Frontend/node_modules/
+Frontend/dist/
+data/*.npz

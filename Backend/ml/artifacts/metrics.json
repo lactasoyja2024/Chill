@@ -1,0 +1,337 @@
+{
+  "model": "Hybrid: TF-IDF 40% + WangchanBERTa 60% (averaged class probabilities)",
+  "labeling": "Google reviews: rating>=4 positive, rating==3 neutral, rating<=2 negative",
+  "classes": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "n_labelled": 60036,
+  "class_counts": {
+    "negative": 3418,
+    "neutral": 3808,
+    "positive": 52810
+  },
+  "split": {
+    "train": 43765,
+    "validation": 9460,
+    "test": 6811
+  },
+  "split_method": "given (time-based from the training CSV)",
+  "neutral_weight": 1.0,
+  "validation_f1_macro": 0.6011,
+  "test": {
+    "f1_macro": 0.6172,
+    "f1_positive": 0.9498,
+    "f1_negative": 0.6732,
+    "precision_negative": 0.6015,
+    "recall_negative": 0.7643,
+    "accuracy": 0.8946,
+    "f1_neutral": 0.2286,
+    "recall_neutral": 0.3548
+  },
+  "test_neutral_weight_1": {
+    "f1_macro": 0.5836,
+    "f1_positive": 0.956,
+    "f1_negative": 0.6156,
+    "precision_negative": 0.5726,
+    "recall_negative": 0.6656,
+    "accuracy": 0.9053,
+    "f1_neutral": 0.1794,
+    "recall_neutral": 0.2137
+  },
+  "test_polarity_only": {
+    "f1_macro": 0.8623,
+    "f1_positive": 0.9842,
+    "f1_negative": 0.7403,
+    "precision_negative": 0.6362,
+    "recall_negative": 0.8854,
+    "accuracy": 0.9703
+  },
+  "baseline_stratified_random_test": {
+    "f1_macro": 0.3269,
+    "f1_positive": 0.8906,
+    "f1_negative": 0.0384,
+    "precision_negative": 0.0337,
+    "recall_negative": 0.0446,
+    "accuracy": 0.7997,
+    "f1_neutral": 0.0517,
+    "recall_neutral": 0.0766
+  },
+  "confusion_matrix_test": {
+    "labels": [
+      "negative",
+      "neutral",
+      "positive"
+    ],
+    "matrix": [
+      [
+        240,
+        47,
+        27
+      ],
+      [
+        62,
+        88,
+        98
+      ],
+      [
+        97,
+        387,
+        5765
+      ]
+    ]
+  },
+  "classification_report_test": {
+    "negative": {
+      "precision": 0.591304347826087,
+      "recall": 0.6496815286624203,
+      "f1-score": 0.6191198786039454,
+      "support": 314.0
+    },
+    "neutral": {
+      "precision": 0.13043478260869565,
+      "recall": 0.2782258064516129,
+      "f1-score": 0.1776061776061776,
+      "support": 248.0
+    },
+    "positive": {
+      "precision": 0.9693447869294256,
+      "recall": 0.9209473515762522,
+      "f1-score": 0.9445265058263581,
+      "support": 6249.0
+    },
+    "accuracy": 0.8850389076493906,
+    "macro avg": {
+      "precision": 0.5636946391214027,
+      "recall": 0.6162848955634285,
+      "f1-score": 0.580417520678827,
+      "support": 6811.0
+    },
+    "weighted avg": {
+      "precision": 0.9213702782008998,
+      "recall": 0.8850389076493906,
+      "f1-score": 0.9015997810654651,
+      "support": 6811.0
+    }
+  },
+  "feature_count": 266536,
+  "training_data": "places_with_reviews_clean.csv",
+  "active_model": "hybrid",
+  "bert_weight": 0.6,
+  "comparison": {
+    "tfidf": {
+      "neutral_weight": 1.7,
+      "test": {
+        "f1_macro": 0.5804,
+        "f1_positive": 0.9445,
+        "f1_negative": 0.6191,
+        "precision_negative": 0.5913,
+        "recall_negative": 0.6497,
+        "accuracy": 0.885,
+        "f1_neutral": 0.1776,
+        "recall_neutral": 0.2782
+      },
+      "test_polarity_only": {
+        "f1_macro": 0.8412,
+        "f1_positive": 0.9835,
+        "f1_negative": 0.699,
+        "precision_negative": 0.6485,
+        "recall_negative": 0.758,
+        "accuracy": 0.9688
+      },
+      "by_length_f1_macro": {
+        "short (<40 chars, like one clause)": 0.4866,
+        "medium (40-149)": 0.5711,
+        "long (150+)": 0.629
+      }
+    },
+    "wangchanberta": {
+      "neutral_weight": 0.8,
+      "test": {
+        "f1_macro": 0.5725,
+        "f1_positive": 0.9206,
+        "f1_negative": 0.5875,
+        "precision_negative": 0.4655,
+        "recall_negative": 0.7962,
+        "accuracy": 0.8469,
+        "f1_neutral": 0.2093,
+        "recall_neutral": 0.4274
+      },
+      "test_polarity_only": {
+        "f1_macro": 0.776,
+        "f1_positive": 0.9672,
+        "f1_negative": 0.5848,
+        "precision_negative": 0.4343,
+        "recall_negative": 0.8949,
+        "accuracy": 0.9392
+      },
+      "by_length_f1_macro": {
+        "short (<40 chars, like one clause)": 0.4211,
+        "medium (40-149)": 0.5816,
+        "long (150+)": 0.6353
+      }
+    },
+    "blend (bert weight 0.6)": {
+      "neutral_weight": 1.0,
+      "test": {
+        "f1_macro": 0.6172,
+        "f1_positive": 0.9498,
+        "f1_negative": 0.6732,
+        "precision_negative": 0.6015,
+        "recall_negative": 0.7643,
+        "accuracy": 0.8946,
+        "f1_neutral": 0.2286,
+        "recall_neutral": 0.3548
+      },
+      "test_polarity_only": {
+        "f1_macro": 0.8623,
+        "f1_positive": 0.9842,
+        "f1_negative": 0.7403,
+        "precision_negative": 0.6362,
+        "recall_negative": 0.8854,
+        "accuracy": 0.9703
+      },
+      "by_length_f1_macro": {
+        "short (<40 chars, like one clause)": 0.5498,
+        "medium (40-149)": 0.6024,
+        "long (150+)": 0.6506
+      }
+    }
+  },
+  "tfidf_baseline": {
+    "model": "TF-IDF (PyThaiNLP newmm word uni+bigram + char_wb 2-4) + LogisticRegression(C=4, class_weight=balanced), 3 classes",
+    "neutral_weight": 1.7,
+    "validation_f1_macro": 0.6011,
+    "test": {
+      "f1_macro": 0.5804,
+      "f1_positive": 0.9445,
+      "f1_negative": 0.6191,
+      "precision_negative": 0.5913,
+      "recall_negative": 0.6497,
+      "accuracy": 0.885,
+      "f1_neutral": 0.1776,
+      "recall_neutral": 0.2782
+    },
+    "test_polarity_only": {
+      "f1_macro": 0.8412,
+      "f1_positive": 0.9835,
+      "f1_negative": 0.699,
+      "precision_negative": 0.6485,
+      "recall_negative": 0.758,
+      "accuracy": 0.9688
+    },
+    "confusion_matrix_test": {
+      "labels": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "matrix": [
+        [
+          204,
+          59,
+          51
+        ],
+        [
+          48,
+          69,
+          131
+        ],
+        [
+          93,
+          401,
+          5755
+        ]
+      ]
+    },
+    "split": {
+      "train": 43765,
+      "validation": 9460,
+      "test": 6811
+    }
+  },
+  "cleaning": {
+    "loaded": 60529,
+    "after_empty_and_duplicate_removal": 60316
+  },
+  "indicative_terms": {
+    "negative": [
+      "แย่มาก",
+      "ไม่",
+      "แย่",
+      "ไม่ สะอาด",
+      "ไม่ แนะนำ",
+      "สวย ตอนเย็น",
+      "เสียความรู้สึก",
+      "ไม่ คุ้มค่า",
+      "ไม่ คุ้ม",
+      "ดี เยี่ยม",
+      "ดีมาก ค่ะ",
+      "เย็น ดี",
+      "ไม่ น่า",
+      "ไม่ ตรง",
+      "อร่อย บรรยากาศ",
+      "เสียดาย ค่ะ",
+      "ไม่ โอเค",
+      "ยัง เป็นธรรมชาติ",
+      "ร้าง",
+      "สกปรก",
+      "บรรยากาศ ดีมาก",
+      "ไล่",
+      "เที่ยว ทะเล",
+      "น้ำเย็น ชื่นใจ",
+      "อากาศเย็น มาก"
+    ],
+    "positive": [
+      "ไม่ แพง",
+      "สวย มาก",
+      "ไม่ ผิดหวัง",
+      "ดีมาก",
+      "ใส",
+      "สวย",
+      "ใจดี",
+      "ชอบ",
+      "น่ารัก",
+      "น้อง",
+      "น้ำ ใส",
+      "ไม่ ไกล",
+      "ยอดเยี่ยม",
+      "ไม่ เสีย",
+      "ถูก มาก",
+      "กางเต็นท์",
+      "ดี ไม่",
+      "ครบ",
+      "เจ้าของ เป็นกันเอง",
+      "สวยงาม เงียบสงบ",
+      "แน่นอน",
+      "เงียบสงบ มาก",
+      "นิด",
+      "พลาด",
+      "กว้าง"
+    ]
+  },
+  "aspects": {
+    "reviews_with_aspects": 42455,
+    "reviews_split_into_clauses": 22032,
+    "clauses_scored": 47981,
+    "aspect_mentions": 95616,
+    "aspect_labels_differing_from_review": 8707
+  },
+  "recommender": {
+    "places": 22947,
+    "vocabulary": 24110,
+    "places_with_review_text": 15233,
+    "global_mean_score": 0.7973,
+    "rating_prior_mean": 4.4883,
+    "interests": {
+      "sea": "ทะเล",
+      "mountain": "ภูเขา",
+      "nature": "ธรรมชาติ",
+      "cafe": "คาเฟ่",
+      "culture": "วัฒนธรรม",
+      "family": "ครอบครัว"
+    }
+  },
+  "built_at": "2026-11-26T14:02:28.940330+00:00"
+}

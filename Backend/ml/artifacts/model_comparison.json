@@ -1,0 +1,171 @@
+{
+  "created_at": "2026-11-12T08:56:47.009236+00:00",
+  "data": {
+    "train": 39543,
+    "validation": 5649,
+    "test": 11299,
+    "negative_share": 0.0608
+  },
+  "rows": [
+    {
+      "key": "B1",
+      "name": "Majority (ทายบวกทุกข้อความ)",
+      "threshold": null,
+      "validation": {
+        "f1_macro": 0.4843,
+        "f1_negative": 0.0,
+        "recall_negative": 0.0,
+        "precision_negative": 0.0
+      },
+      "test": {
+        "f1_macro": 0.4843,
+        "f1_negative": 0.0,
+        "recall_negative": 0.0,
+        "precision_negative": 0.0
+      }
+    },
+    {
+      "key": "B2",
+      "name": "สุ่มตามสัดส่วน",
+      "threshold": null,
+      "validation": {
+        "f1_macro": 0.5056,
+        "f1_negative": 0.0719,
+        "recall_negative": 0.0727,
+        "precision_negative": 0.0712
+      },
+      "test": {
+        "f1_macro": 0.4973,
+        "f1_negative": 0.0548,
+        "recall_negative": 0.0539,
+        "precision_negative": 0.0557
+      }
+    },
+    {
+      "key": "C1",
+      "name": "คำ + Naive Bayes",
+      "threshold": 0.5,
+      "validation": {
+        "f1_macro": 0.52,
+        "f1_negative": 0.0727,
+        "recall_negative": 0.0407,
+        "precision_negative": 0.3415
+      },
+      "test": {
+        "f1_macro": 0.5177,
+        "f1_negative": 0.068,
+        "recall_negative": 0.0378,
+        "precision_negative": 0.3333
+      }
+    },
+    {
+      "key": "C2",
+      "name": "คำ + LogReg",
+      "threshold": 0.5,
+      "validation": {
+        "f1_macro": 0.8003,
+        "f1_negative": 0.6197,
+        "recall_negative": 0.4855,
+        "precision_negative": 0.8564
+      },
+      "test": {
+        "f1_macro": 0.8048,
+        "f1_negative": 0.6286,
+        "recall_negative": 0.5051,
+        "precision_negative": 0.8321
+      }
+    },
+    {
+      "key": "C3",
+      "name": "คำ + LogReg balanced",
+      "threshold": 0.5,
+      "validation": {
+        "f1_macro": 0.7721,
+        "f1_negative": 0.5809,
+        "recall_negative": 0.7674,
+        "precision_negative": 0.4673
+      },
+      "test": {
+        "f1_macro": 0.769,
+        "f1_negative": 0.5762,
+        "recall_negative": 0.7817,
+        "precision_negative": 0.4562
+      }
+    },
+    {
+      "key": "C4",
+      "name": "ตัวอักษร + LogReg balanced",
+      "threshold": 0.5,
+      "validation": {
+        "f1_macro": 0.8191,
+        "f1_negative": 0.6633,
+        "recall_negative": 0.7558,
+        "precision_negative": 0.5909
+      },
+      "test": {
+        "f1_macro": 0.8164,
+        "f1_negative": 0.6593,
+        "recall_negative": 0.7802,
+        "precision_negative": 0.5708
+      }
+    },
+    {
+      "key": "C5",
+      "name": "ทั้งหมด + LinearSVC balanced",
+      "threshold": null,
+      "validation": {
+        "f1_macro": 0.8217,
+        "f1_negative": 0.6635,
+        "recall_negative": 0.6163,
+        "precision_negative": 0.7186
+      },
+      "test": {
+        "f1_macro": 0.8302,
+        "f1_negative": 0.68,
+        "recall_negative": 0.6434,
+        "precision_negative": 0.721
+      }
+    },
+    {
+      "key": "C6",
+      "name": "ทั้งหมด + LogReg balanced (เกณฑ์ 0.5)",
+      "threshold": 0.5,
+      "validation": {
+        "f1_macro": 0.8323,
+        "f1_negative": 0.686,
+        "recall_negative": 0.7209,
+        "precision_negative": 0.6544
+      },
+      "test": {
+        "f1_macro": 0.8318,
+        "f1_negative": 0.6854,
+        "recall_negative": 0.7293,
+        "precision_negative": 0.6465
+      }
+    },
+    {
+      "key": "C6*",
+      "name": "ทั้งหมด + LogReg balanced + ปรับเกณฑ์เป็น 0.5 (ใช้จริงบนเว็บ)",
+      "threshold": 0.5,
+      "validation": {
+        "f1_macro": 0.8323,
+        "f1_negative": 0.686,
+        "recall_negative": 0.7209,
+        "precision_negative": 0.6544
+      },
+      "test": {
+        "f1_macro": 0.8318,
+        "f1_negative": 0.6854,
+        "recall_negative": 0.7293,
+        "precision_negative": 0.6465
+      }
+    }
+  ],
+  "chosen_on_validation": "C6",
+  "check_against_production": {
+    "matches_metrics_json": false,
+    "production_threshold": 0.4,
+    "largest_difference": 0.0597
+  },
+  "notes": "Same cleaning, tokenisation, labels and split as scripts/build_ml.py (random_state=42). Model choice uses validation F1 macro only."
+}

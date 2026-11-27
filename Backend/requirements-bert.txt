@@ -1,0 +1,8 @@
+# Optional: WangchanBERTa review sentiment (scripts/train_wangchanberta.py, and scripts/build_ml when a
+# fine-tuned model is in ml/artifacts/wangchanberta_sentiment/). The web API does not need these.
+#   pip install -r requirements-bert.txt
+# CPU-only PyTorch is enough for scoring; train on a GPU (Google Colab) if you can.
+torch>=2.4
+transformers>=4.46
+sentencepiece>=0.2      # WangchanBERTa's tokenizer
+protobuf>=4.25          # needed by the tokenizer conversion in transformers
