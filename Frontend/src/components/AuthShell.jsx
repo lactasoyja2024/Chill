@@ -1,3 +1,4 @@
+import { publicUrl } from '../lib/publicUrl'
 import { useEffect, useRef, useState } from 'react'
 import { MiniSky } from './TravelFx'
 
@@ -6,7 +7,7 @@ export function AuthShell({ title, subtitle, children }) {
   return (
     <div className="mx-auto grid max-w-5xl gap-0 px-4 py-10 sm:px-6 md:grid-cols-[1fr_1.1fr] md:py-16">
       <aside className="auth-aside promo-sky relative hidden overflow-hidden rounded-l-[32px] p-10 text-white md:block">
-        <div className="kenburns absolute inset-0 bg-cover bg-center opacity-60" style={{ backgroundImage: 'url(/hero-sea.jpg)' }} aria-hidden="true" />
+        <div className="kenburns absolute inset-0 bg-cover bg-center opacity-60" style={{ backgroundImage: `url(${publicUrl('hero-sea.jpg')})` }} aria-hidden="true" />
         <div className="absolute inset-0 bg-gradient-to-b from-[#0f2731]/75 via-[#0f2731]/35 to-[#0f2731]/70" aria-hidden="true" />
         <MiniSky />
         <div className="relative">

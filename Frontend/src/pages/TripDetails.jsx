@@ -1,3 +1,4 @@
+import { publicUrl } from '../lib/publicUrl'
 import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { RoutingNotice } from '../components/Bits'
@@ -42,7 +43,7 @@ export default function TripDetails() {
   return (
     <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6">
       <PageBanner
-        image="/place-photos/phu-saimork-villa.jpg"
+        image={publicUrl('place-photos/phu-saimork-villa.jpg')}
         title={trip.name}
         subtitle={`${fmtThaiDate(trip.start_date)} ถึง ${fmtThaiDate(schedule.days[schedule.days.length - 1].date)}, ${trip.days.length} วัน, ระยะทางรวม ${schedule.totals.distance_km} กม., เดินทาง ${fmtDuration(schedule.totals.travel_min)}`}
         right={

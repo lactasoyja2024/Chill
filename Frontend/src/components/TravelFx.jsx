@@ -1,3 +1,4 @@
+import { publicUrl } from '../lib/publicUrl'
 import { useEffect, useRef, useState } from 'react'
 import { prefersReducedMotion } from '../lib/fx'
 
@@ -125,7 +126,7 @@ export function MiniSky() {
 }
 
 /** Photo banner that opens a page: title, subtitle and an optional action on the right. */
-export function PageBanner({ title, subtitle, image = '/hero-sea.jpg', right, children }) {
+export function PageBanner({ title, subtitle, image = publicUrl('hero-sea.jpg'), right, children }) {
   const ref = useParallax()
   return (
     <section ref={ref} className="page-banner relative mb-8 overflow-hidden">

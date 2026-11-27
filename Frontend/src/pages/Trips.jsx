@@ -1,3 +1,4 @@
+import { publicUrl } from '../lib/publicUrl'
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { CardSkeletons, EmptyState, ErrorState } from '../components/States'
@@ -38,7 +39,7 @@ export default function Trips() {
   return (
     <div className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
       <PageBanner
-        image="/place-photos/baan-rabiang-na.jpg"
+        image={publicUrl('place-photos/baan-rabiang-na.jpg')}
         title="ทริปของฉัน"
         subtitle={`ทริปในบัญชีของ ${user?.name || ''}`}
         right={<Link to="/planner" className="btn-ripple inline-block rounded-full bg-white px-5 py-2.5 text-sm font-medium text-forest shadow-lg shadow-black/15 transition hover:-translate-y-0.5">วางแผนทริป</Link>}

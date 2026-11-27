@@ -1,3 +1,4 @@
+import { publicUrl } from '../lib/publicUrl'
 import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, Outlet, useLocation, useNavigationType } from 'react-router-dom'
 import { attachRipple, prefersReducedMotion } from '../lib/fx'
@@ -9,7 +10,7 @@ import NotificationBell from './NotificationBell'
 function Logo() {
   return (
     <Link to="/" className="brand-symbol" aria-label="Chill with me หน้าแรก">
-      <img src="/chill-symbol.png" alt="" width="1024" height="1024" />
+      <img src={publicUrl('chill-symbol.png')} alt="" width="1024" height="1024" />
       <span className="brand-wordmark">Chill with me</span>
     </Link>
   )

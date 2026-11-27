@@ -1,9 +1,10 @@
 // Verified place-specific photographs. Keys are exact dataset place IDs, never fuzzy names.
 // Photos uploaded by administrators still take precedence.
+import { publicUrl } from './publicUrl'
 export const curatedPlacePhotos = {
   ChIJl0M90fRtHTERCZMNidsW6W0: {
     source: 'curated',
-    url: '/place-photos/bangkok-elephant-park.jpeg',
+    url: publicUrl('place-photos/bangkok-elephant-park.jpeg'),
     title: 'Bangkok Elephant Park',
     author: 'Bangkok Elephant Park',
     source_url: 'https://www.elephantstandards.com/camps/bangkok-elephant-park',
@@ -11,7 +12,7 @@ export const curatedPlacePhotos = {
   },
   "ChIJPzZsMU6Z4jARQUzvk913bCo": {
     "source": "curated",
-    "url": "/place-photos/grand-palace.jpg",
+    "url": publicUrl('place-photos/grand-palace.jpg'),
     "title": "Grand Palace",
     "author": "Civitatis",
     "source_url": "https://www.civitatis.com/en/bangkok/bangkok-tour-cruise-passengers/",
@@ -20,7 +21,7 @@ export const curatedPlacePhotos = {
   },
   "ChIJGzV2mdKY4jARdIb62T7BoE4": {
     "source": "curated",
-    "url": "/place-photos/mahanakhon.jpg",
+    "url": publicUrl('place-photos/mahanakhon.jpg'),
     "title": "King Power Mahanakhon",
     "author": "MyGuide Bangkok",
     "provider": "MyGuide Bangkok",
@@ -29,7 +30,7 @@ export const curatedPlacePhotos = {
   },
   "ChIJ-UkaTEl04jAR2QgEGFAM1dU": {
     "source": "curated",
-    "url": "/place-photos/wat-mahathat.jpg",
+    "url": publicUrl('place-photos/wat-mahathat.jpg'),
     "title": "Wat Mahathat, Ayutthaya",
     "author": "Gerry Gantt",
     "source_url": "https://www.gerryganttphotography.com/wat_mahathat.htm",
@@ -38,7 +39,7 @@ export const curatedPlacePhotos = {
   },
   "ChIJD69jU_lHUDAR1J7F_gX4Tu0": {
     "source": "curated",
-    "url": "/place-photos/phuket-elephant-care.jpg",
+    "url": publicUrl('place-photos/phuket-elephant-care.jpg'),
     "title": "Phuket Elephant Care",
     "author": "Phuket Elephant Care",
     "source_url": "https://phuketelephant.care/",
@@ -47,7 +48,7 @@ export const curatedPlacePhotos = {
   },
   "ChIJp-qLmcCZ4jARYoCSpq8q75M": {
     "source": "curated",
-    "url": "/place-photos/living-green-bangkok.jpg",
+    "url": publicUrl('place-photos/living-green-bangkok.jpg'),
     "title": "Living Green Elephant Sanctuary, Bangkok program",
     "author": "Living Green / GetYourGuide",
     "source_url": "https://www.getyourguide.com/bangkok-l169/from-bangkok-living-green-elephant-sanctuary-day-trip-t913927/",
@@ -56,7 +57,7 @@ export const curatedPlacePhotos = {
   },
   "ChIJpfUnQQSJ2TARrKLsGWs5Jyw": {
     "source": "curated",
-    "url": "/place-photos/passa-tea-plantation.jpg",
+    "url": publicUrl('place-photos/passa-tea-plantation.jpg'),
     "title": "PASSA Tea Plantation at Mae On",
     "author": "TripNiceDay / สดชื่น กัญชนะ",
     "source_url": "https://www.tripniceday.com/en/place/passa-tea-plantation-%F0%9F%8D%B5%F0%9F%8C%B1",
@@ -65,7 +66,7 @@ export const curatedPlacePhotos = {
   },
   "ChIJR5MWGtEA2zAR7s6CkejxlG4": {
     "source": "curated",
-    "url": "/place-photos/baan-rabiang-na.jpg",
+    "url": publicUrl('place-photos/baan-rabiang-na.jpg'),
     "title": "Baan Rabiang Na, Pa Bong Piang",
     "author": "Thai-tour",
     "source_url": "https://www.thai-tour.com/place/3976",
@@ -74,7 +75,7 @@ export const curatedPlacePhotos = {
   },
   "ChIJFd2v-Ncw2jAR1e8D9NDKuIw": {
     "source": "curated",
-    "url": "/place-photos/the-camp-muay-thai.webp",
+    "url": publicUrl('place-photos/the-camp-muay-thai.webp'),
     "title": "The Camp Muay Thai Resort and Academy",
     "author": "The Camp",
     "source_url": "https://www.thecamp-chiangmai.com/",
@@ -83,7 +84,7 @@ export const curatedPlacePhotos = {
   },
   "ChIJiXGB-sJz2jARt6J8arpB3Gs": {
     "source": "curated",
-    "url": "/place-photos/phu-saimork-villa.jpg",
+    "url": publicUrl('place-photos/phu-saimork-villa.jpg'),
     "title": "Phu Saimork Villa",
     "author": "Phu Saimork Villa / Trip.com",
     "source_url": "https://ca.trip.com/hotels/mae-taeng-hotel-detail-133718582/phusaimorkvilla/",

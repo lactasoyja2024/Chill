@@ -1,3 +1,4 @@
+import { publicUrl } from '../lib/publicUrl'
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import CardRail from '../components/CardRail'
@@ -683,11 +684,11 @@ function IdeaMarquee() {
 
 /** Real photographed places from the dataset (see curatedPlacePhotos.js), shown as a bento grid. */
 const FEATURED = [
-  { id: 'ChIJPzZsMU6Z4jARQUzvk913bCo', name: 'พระบรมมหาราชวัง', province: 'กรุงเทพมหานคร', rating: 4.6, photo: '/place-photos/grand-palace.jpg', tag: 'วัฒนธรรม' },
-  { id: 'ChIJpfUnQQSJ2TARrKLsGWs5Jyw', name: 'ไร่ชาผัสสะ แม่ออน', province: 'เชียงใหม่', rating: 4.9, photo: '/place-photos/passa-tea-plantation.jpg', tag: 'ภูเขา' },
-  { id: 'ChIJ-UkaTEl04jAR2QgEGFAM1dU', name: 'วัดมหาธาตุ', province: 'พระนครศรีอยุธยา', rating: 4.7, photo: '/place-photos/wat-mahathat.jpg', tag: 'เมืองเก่า' },
-  { id: 'ChIJR5MWGtEA2zAR7s6CkejxlG4', name: 'บ้านระเบียงนา ป่าบงเปียง', province: 'เชียงใหม่', rating: 4.7, photo: '/place-photos/baan-rabiang-na.jpg', tag: 'นาขั้นบันได' },
-  { id: 'ChIJGzV2mdKY4jARdIb62T7BoE4', name: 'คิง เพาเวอร์ มหานคร', province: 'กรุงเทพมหานคร', rating: 4.7, photo: '/place-photos/mahanakhon.jpg', tag: 'วิวเมือง' },
+  { id: 'ChIJPzZsMU6Z4jARQUzvk913bCo', name: 'พระบรมมหาราชวัง', province: 'กรุงเทพมหานคร', rating: 4.6, photo: publicUrl('place-photos/grand-palace.jpg'), tag: 'วัฒนธรรม' },
+  { id: 'ChIJpfUnQQSJ2TARrKLsGWs5Jyw', name: 'ไร่ชาผัสสะ แม่ออน', province: 'เชียงใหม่', rating: 4.9, photo: publicUrl('place-photos/passa-tea-plantation.jpg'), tag: 'ภูเขา' },
+  { id: 'ChIJ-UkaTEl04jAR2QgEGFAM1dU', name: 'วัดมหาธาตุ', province: 'พระนครศรีอยุธยา', rating: 4.7, photo: publicUrl('place-photos/wat-mahathat.jpg'), tag: 'เมืองเก่า' },
+  { id: 'ChIJR5MWGtEA2zAR7s6CkejxlG4', name: 'บ้านระเบียงนา ป่าบงเปียง', province: 'เชียงใหม่', rating: 4.7, photo: publicUrl('place-photos/baan-rabiang-na.jpg'), tag: 'นาขั้นบันได' },
+  { id: 'ChIJGzV2mdKY4jARdIb62T7BoE4', name: 'คิง เพาเวอร์ มหานคร', province: 'กรุงเทพมหานคร', rating: 4.7, photo: publicUrl('place-photos/mahanakhon.jpg'), tag: 'วิวเมือง' },
 ]
 
 function FeaturedCard({ place, i }) {
@@ -742,7 +743,7 @@ export default function Home() {
         className="home-hero relative h-[22rem] overflow-hidden bg-[#1a8bb5] sm:h-[30rem]"
       >
         <div className="hero-photo absolute inset-0" aria-hidden="true">
-          <div className="kenburns absolute inset-0 bg-cover bg-center" style={{ backgroundImage: 'url(/hero-sea.jpg)' }} />
+          <div className="kenburns absolute inset-0 bg-cover bg-center" style={{ backgroundImage: `url(${publicUrl('hero-sea.jpg')})` }} />
         </div>
         <div className="absolute inset-0 bg-gradient-to-b from-[#06394a]/50 via-[#06394a]/10 to-transparent" aria-hidden="true" />
         <HeroSky />

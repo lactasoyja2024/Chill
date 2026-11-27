@@ -398,7 +398,9 @@ export default function PlaceArt({ place, className = '', showLabel = true, live
   const [ref, photo] = usePlacePhoto(place?.place_id, usePhoto)
   const [loadedUrl, setLoadedUrl] = useState(null)
   // banners are wide, so they get the large file; cards and thumbnails the small one
-  const src = photo && assetUrl(w > 600 ? photo.url : photo.thumb_url || photo.url)
+  const pick = photo && (w > 600 ? photo.url : photo.thumb_url || photo.url)
+  // curated photos live in /public (already base-resolved); only server paths need the API host
+  const src = photo && (photo.source === 'curated' ? pick : assetUrl(pick))
   const credit = photo ? creditText(photo) : ''
   const creditLink = photo?.source_url || photo?.article_url
   const shown = photo && loadedUrl === src

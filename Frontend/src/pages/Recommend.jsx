@@ -1,3 +1,4 @@
+import { publicUrl } from '../lib/publicUrl'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { InterestChips, useInterests } from '../components/Bits'
@@ -300,7 +301,7 @@ export default function Recommend() {
   return (
     <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6">
       <PageBanner
-        image="/place-photos/passa-tea-plantation.jpg"
+        image={publicUrl('place-photos/passa-tea-plantation.jpg')}
         title={mode === 'location' ? 'ที่เที่ยวใกล้จุดเริ่มต้น' : 'ที่เที่ยวที่ตรงกับคุณ'}
         subtitle="จัดอันดับด้วย Content-Based Filtering ร่วมกับคะแนนรีวิวและผลวิเคราะห์ความรู้สึกจากข้อความรีวิว"
       />
